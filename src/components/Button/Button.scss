@@ -1,0 +1,14 @@
+@use "../../styles/variables" as *;
+
+.btn {
+  padding: 10px 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px;
+
+  &--primary {
+    background: $primary;
+    color: $white;
+  }
+}
